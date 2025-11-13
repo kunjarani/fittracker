@@ -9,7 +9,7 @@ Do a git clone :  git clone https://github.com/kunjarani/fittracker.git
 Open terminal/command prompt:
 
 ```bash
-cd fittrack/backend
+cd fittracker/backend
 npm install
 npm start
 ```
@@ -21,7 +21,7 @@ npm start
 Open a NEW terminal/command prompt:
 
 ```bash
-cd fittrack/frontend
+cd fittracker/frontend
 npm install
 npm run dev
 ```

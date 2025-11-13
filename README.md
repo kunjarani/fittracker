@@ -1,5 +1,7 @@
 # FitTrack - Quick Start Guide
 
+Do a git clone :  git clone https://github.com/kunjarani/fittracker.git
+
 ## Step-by-Step Setup
 
 ### 1. Install Backend

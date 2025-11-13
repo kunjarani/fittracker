@@ -24,7 +24,6 @@ npm start
 
 Server runs on: `http://localhost:5000`
 
-> **Note**: The project now uses TypeScript. See [TYPESCRIPT_MIGRATION.md](./TYPESCRIPT_MIGRATION.md) for details.
 
 ## API Endpoints
 
@@ -60,15 +59,5 @@ User data is stored in `users.json` file (auto-generated on first save).
 - @types/*: Type definitions for Node.js and Express
 - nodemon: Development auto-reload
 
-## Project Structure
 
-```
-backend/
-├── src/
-│   ├── server.ts          # Main server (TypeScript)
-│   └── types/
-│       └── index.ts       # Type definitions
-├── dist/                  # Compiled output (gitignored)
-├── tsconfig.json          # TypeScript config
-└── package.json           # Dependencies & scripts
 ```
